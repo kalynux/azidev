@@ -1,1 +1,1 @@
-cferfefef
+const mal = "dangerous";
